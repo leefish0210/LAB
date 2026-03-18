@@ -22,15 +22,33 @@
 		}
 		.home{
 			color:#67B79E;
+		}	
+		nav {
+  		border: 1px solid black;
+  		width: fit-content;
+  		margin: auto;
+  		padding: 15px 30px;
+		}
+		nav a {
+  		text-decoration: none;
+  		color: black;
+  		margin: 0 20px;
+  		font-weight: bold;	
+		}
+		nav a.active {
+  		color: #67B79E;
+		}
+		nav a:hover {
+  		color: #67B79E;
 		}
 	</style>
 <body>
-	<h3>
-		<span style="margin-right: 20px;"class=home >HOME</span>
-		<span style="margin-right: 20px;">NEWS</span>
-		<span style="margin-right: 20px;">CONTACT</span>
-		<span>ABOUT</span>
-	</h3>
+	<nav>
+  		<a href="#" class="active">HOME</a>
+  		<a href="#">NEWS</a>
+  		<a href="#">CONTACT</a>
+  		<a href="#">ABOUT</a>
+	</nav>
 	<div class="image">
 	<h1>Welcome to the Faculty of Computing</h1>
 	<hr>
