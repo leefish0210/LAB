@@ -1,0 +1,20 @@
+header{
+    background-image: url(images/bg-header.jpg);
+    height: 150px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+footer{
+    background-image: url(images/bg-footer.jpg);
+    height: 150px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 20px;
+}
+
+h1{
+    color: #2E8B57;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+}
